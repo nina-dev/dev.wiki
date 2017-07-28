@@ -32,7 +32,7 @@ git commit –amend
 git reset HEAD  <commit>
 ```   
 
-コミットも push もしてある場合は「git revert  
+コミットも push もしてある場合は「git revert」  
 指定したコミットを元に戻して新しいコミットにする
 ```html:sample
 git revert <commit>
