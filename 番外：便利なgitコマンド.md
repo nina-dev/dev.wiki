@@ -21,4 +21,21 @@ git mv a.txt new_a.txt
 ```html:sample
 git commit –amend
 ```  
-(共有リポジトリにプッシュしたものについては行わないようにする) 
+(共有リポジトリにプッシュしたものについては行わないようにする)  
+
+
+**▼コミットした内容をなかったことにしたい（打ち消したい）時**  
+
+コミット済みだけれど push はしてない場合は「git reset」  
+指定したコミットを取り消して過去の状態に戻る
+```html:sample
+git reset HEAD  <commit>
+```   
+
+コミットも push もしてある場合は「git revert  
+指定したコミットを元に戻して新しいコミットにする
+```html:sample
+git revert <commit>
+```  
+
+
