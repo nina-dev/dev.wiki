@@ -38,4 +38,8 @@ git reset HEAD  <commit>
 git revert <commit>
 ```  
 
+**▼excludeファイルにローカル環境だけ無視したいファイルを登録**  
+
+http://tbpgr.hatenablog.com/entry/20130610/1370873259
+
 
